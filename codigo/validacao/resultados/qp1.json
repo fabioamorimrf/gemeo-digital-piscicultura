@@ -1,0 +1,846 @@
+{
+ "geral": {
+  "OD": {
+   "hibrido": {
+    "total": {
+     "RMSE": 1.776,
+     "MAE": 0.836,
+     "n": 1426392
+    },
+    "ate6h": {
+     "RMSE": 0.903,
+     "MAE": 0.448,
+     "n": 713196
+    },
+    "de6a12h": {
+     "RMSE": 2.344,
+     "MAE": 1.223,
+     "n": 713196
+    }
+   },
+   "mecanistico": {
+    "total": {
+     "RMSE": 1.919,
+     "MAE": 1.131,
+     "n": 1426392
+    },
+    "ate6h": {
+     "RMSE": 1.002,
+     "MAE": 0.644,
+     "n": 713196
+    },
+    "de6a12h": {
+     "RMSE": 2.523,
+     "MAE": 1.619,
+     "n": 713196
+    }
+   }
+  },
+  "Tw": {
+   "gemeo": {
+    "RMSE": 0.616,
+    "MAE": 0.48,
+    "n": 1426392
+   },
+   "mecanistico": {
+    "RMSE": 0.791,
+    "MAE": 0.563,
+    "n": 1426392
+   }
+  },
+  "peso7d": {
+   "hibrido": {
+    "RMSE": 11.523,
+    "MAE": 8.425,
+    "n": 659
+   },
+   "mecanistico": {
+    "RMSE": 11.076,
+    "MAE": 8.253,
+    "n": 659
+   },
+   "erroRelHib": 1.98,
+   "erroRelMec": 2.02
+  },
+  "peso28d": {
+   "hibrido": {
+    "RMSE": 16.525,
+    "MAE": 12.812,
+    "n": 551
+   },
+   "mecanistico": {
+    "RMSE": 22.025,
+    "MAE": 18.311,
+    "n": 551
+   },
+   "erroRelHib": 2.84,
+   "erroRelMec": 4.21
+  },
+  "biomassa7d": {
+   "hibrido": {
+    "RMSE": 46.092,
+    "MAE": 33.699,
+    "n": 659
+   },
+   "mecanistico": {
+    "RMSE": 44.304,
+    "MAE": 33.011,
+    "n": 659
+   }
+  },
+  "biomassa28d": {
+   "hibrido": {
+    "RMSE": 66.1,
+    "MAE": 51.246,
+    "n": 551
+   },
+   "mecanistico": {
+    "RMSE": 88.098,
+    "MAE": 73.245,
+    "n": 551
+   }
+  },
+  "alfaMedio": 1.075
+ },
+ "porData": {
+  "2027-03-01": {
+   "OD": {
+    "hibrido": {
+     "total": {
+      "RMSE": 0.829,
+      "MAE": 0.44,
+      "n": 350280
+     },
+     "ate6h": {
+      "RMSE": 0.431,
+      "MAE": 0.249,
+      "n": 175140
+     },
+     "de6a12h": {
+      "RMSE": 1.09,
+      "MAE": 0.63,
+      "n": 175140
+     }
+    },
+    "mecanistico": {
+     "total": {
+      "RMSE": 1.151,
+      "MAE": 0.82,
+      "n": 350280
+     },
+     "ate6h": {
+      "RMSE": 0.655,
+      "MAE": 0.479,
+      "n": 175140
+     },
+     "de6a12h": {
+      "RMSE": 1.49,
+      "MAE": 1.161,
+      "n": 175140
+     }
+    }
+   },
+   "Tw": {
+    "gemeo": {
+     "RMSE": 0.595,
+     "MAE": 0.482,
+     "n": 350280
+    },
+    "mecanistico": {
+     "RMSE": 0.67,
+     "MAE": 0.485,
+     "n": 350280
+    }
+   },
+   "peso7d": {
+    "hibrido": {
+     "RMSE": 10.644,
+     "MAE": 7.946,
+     "n": 159
+    },
+    "mecanistico": {
+     "RMSE": 9.906,
+     "MAE": 7.541,
+     "n": 159
+    },
+    "erroRelHib": 1.84,
+    "erroRelMec": 1.8
+   },
+   "peso28d": {
+    "hibrido": {
+     "RMSE": 16.684,
+     "MAE": 13.25,
+     "n": 132
+    },
+    "mecanistico": {
+     "RMSE": 23.313,
+     "MAE": 19.32,
+     "n": 132
+    },
+    "erroRelHib": 2.84,
+    "erroRelMec": 4.24
+   },
+   "biomassa7d": {
+    "hibrido": {
+     "RMSE": 42.575,
+     "MAE": 31.783,
+     "n": 159
+    },
+    "mecanistico": {
+     "RMSE": 39.624,
+     "MAE": 30.165,
+     "n": 159
+    }
+   },
+   "biomassa28d": {
+    "hibrido": {
+     "RMSE": 66.737,
+     "MAE": 53.001,
+     "n": 132
+    },
+    "mecanistico": {
+     "RMSE": 93.251,
+     "MAE": 77.279,
+     "n": 132
+    }
+   },
+   "alfaMedio": 1.096
+  },
+  "2027-06-01": {
+   "OD": {
+    "hibrido": {
+     "total": {
+      "RMSE": 1.522,
+      "MAE": 0.725,
+      "n": 371304
+     },
+     "ate6h": {
+      "RMSE": 0.781,
+      "MAE": 0.399,
+      "n": 185652
+     },
+     "de6a12h": {
+      "RMSE": 2.006,
+      "MAE": 1.052,
+      "n": 185652
+     }
+    },
+    "mecanistico": {
+     "total": {
+      "RMSE": 1.678,
+      "MAE": 1.002,
+      "n": 371304
+     },
+     "ate6h": {
+      "RMSE": 0.891,
+      "MAE": 0.581,
+      "n": 185652
+     },
+     "de6a12h": {
+      "RMSE": 2.199,
+      "MAE": 1.422,
+      "n": 185652
+     }
+    }
+   },
+   "Tw": {
+    "gemeo": {
+     "RMSE": 0.708,
+     "MAE": 0.541,
+     "n": 371304
+    },
+    "mecanistico": {
+     "RMSE": 0.954,
+     "MAE": 0.678,
+     "n": 371304
+    }
+   },
+   "peso7d": {
+    "hibrido": {
+     "RMSE": 11.576,
+     "MAE": 8.239,
+     "n": 174
+    },
+    "mecanistico": {
+     "RMSE": 11.151,
+     "MAE": 8.414,
+     "n": 174
+    },
+    "erroRelHib": 2.06,
+    "erroRelMec": 2.32
+   },
+   "peso28d": {
+    "hibrido": {
+     "RMSE": 15.689,
+     "MAE": 12.57,
+     "n": 147
+    },
+    "mecanistico": {
+     "RMSE": 22.13,
+     "MAE": 18.373,
+     "n": 147
+    },
+    "erroRelHib": 3.19,
+    "erroRelMec": 4.69
+   },
+   "biomassa7d": {
+    "hibrido": {
+     "RMSE": 46.304,
+     "MAE": 32.956,
+     "n": 174
+    },
+    "mecanistico": {
+     "RMSE": 44.604,
+     "MAE": 33.658,
+     "n": 174
+    }
+   },
+   "biomassa28d": {
+    "hibrido": {
+     "RMSE": 62.757,
+     "MAE": 50.278,
+     "n": 147
+    },
+    "mecanistico": {
+     "RMSE": 88.52,
+     "MAE": 73.493,
+     "n": 147
+    }
+   },
+   "alfaMedio": 1.089
+  },
+  "2027-09-01": {
+   "OD": {
+    "hibrido": {
+     "total": {
+      "RMSE": 2.372,
+      "MAE": 1.193,
+      "n": 354024
+     },
+     "ate6h": {
+      "RMSE": 1.203,
+      "MAE": 0.624,
+      "n": 177012
+     },
+     "de6a12h": {
+      "RMSE": 3.132,
+      "MAE": 1.763,
+      "n": 177012
+     }
+    },
+    "mecanistico": {
+     "total": {
+      "RMSE": 2.464,
+      "MAE": 1.433,
+      "n": 354024
+     },
+     "ate6h": {
+      "RMSE": 1.26,
+      "MAE": 0.799,
+      "n": 177012
+     },
+     "de6a12h": {
+      "RMSE": 3.25,
+      "MAE": 2.066,
+      "n": 177012
+     }
+    }
+   },
+   "Tw": {
+    "gemeo": {
+     "RMSE": 0.61,
+     "MAE": 0.467,
+     "n": 354024
+    },
+    "mecanistico": {
+     "RMSE": 0.847,
+     "MAE": 0.61,
+     "n": 354024
+    }
+   },
+   "peso7d": {
+    "hibrido": {
+     "RMSE": 11.799,
+     "MAE": 8.672,
+     "n": 164
+    },
+    "mecanistico": {
+     "RMSE": 11.534,
+     "MAE": 8.503,
+     "n": 164
+    },
+    "erroRelHib": 1.99,
+    "erroRelMec": 1.97
+   },
+   "peso28d": {
+    "hibrido": {
+     "RMSE": 16.669,
+     "MAE": 12.577,
+     "n": 137
+    },
+    "mecanistico": {
+     "RMSE": 21.304,
+     "MAE": 17.849,
+     "n": 137
+    },
+    "erroRelHib": 2.62,
+    "erroRelMec": 3.93
+   },
+   "biomassa7d": {
+    "hibrido": {
+     "RMSE": 47.196,
+     "MAE": 34.689,
+     "n": 164
+    },
+    "mecanistico": {
+     "RMSE": 46.137,
+     "MAE": 34.011,
+     "n": 164
+    }
+   },
+   "biomassa28d": {
+    "hibrido": {
+     "RMSE": 66.676,
+     "MAE": 50.309,
+     "n": 137
+    },
+    "mecanistico": {
+     "RMSE": 85.214,
+     "MAE": 71.398,
+     "n": 137
+    }
+   },
+   "alfaMedio": 1.058
+  },
+  "2027-12-01": {
+   "OD": {
+    "hibrido": {
+     "total": {
+      "RMSE": 2.003,
+      "MAE": 0.987,
+      "n": 350784
+     },
+     "ate6h": {
+      "RMSE": 1.012,
+      "MAE": 0.521,
+      "n": 175392
+     },
+     "de6a12h": {
+      "RMSE": 2.646,
+      "MAE": 1.453,
+      "n": 175392
+     }
+    },
+    "mecanistico": {
+     "total": {
+      "RMSE": 2.132,
+      "MAE": 1.276,
+      "n": 350784
+     },
+     "ate6h": {
+      "RMSE": 1.099,
+      "MAE": 0.718,
+      "n": 175392
+     },
+     "de6a12h": {
+      "RMSE": 2.808,
+      "MAE": 1.833,
+      "n": 175392
+     }
+    }
+   },
+   "Tw": {
+    "gemeo": {
+     "RMSE": 0.533,
+     "MAE": 0.425,
+     "n": 350784
+    },
+    "mecanistico": {
+     "RMSE": 0.639,
+     "MAE": 0.47,
+     "n": 350784
+    }
+   },
+   "peso7d": {
+    "hibrido": {
+     "RMSE": 12.003,
+     "MAE": 8.844,
+     "n": 162
+    },
+    "mecanistico": {
+     "RMSE": 11.597,
+     "MAE": 8.525,
+     "n": 162
+    },
+    "erroRelHib": 2.02,
+    "erroRelMec": 1.97
+   },
+   "peso28d": {
+    "hibrido": {
+     "RMSE": 17.099,
+     "MAE": 12.884,
+     "n": 135
+    },
+    "mecanistico": {
+     "RMSE": 21.321,
+     "MAE": 17.726,
+     "n": 135
+    },
+    "erroRelHib": 2.67,
+    "erroRelMec": 3.91
+   },
+   "biomassa7d": {
+    "hibrido": {
+     "RMSE": 48.012,
+     "MAE": 35.375,
+     "n": 162
+    },
+    "mecanistico": {
+     "RMSE": 46.39,
+     "MAE": 34.098,
+     "n": 162
+    }
+   },
+   "biomassa28d": {
+    "hibrido": {
+     "RMSE": 68.396,
+     "MAE": 51.534,
+     "n": 135
+    },
+    "mecanistico": {
+     "RMSE": 85.285,
+     "MAE": 70.904,
+     "n": 135
+    }
+   },
+   "alfaMedio": 1.056
+  }
+ },
+ "porAlfa": {
+  "0.92": {
+   "OD": {
+    "hibrido": {
+     "total": {
+      "RMSE": 1.761,
+      "MAE": 0.826,
+      "n": 509760
+     },
+     "ate6h": {
+      "RMSE": 0.894,
+      "MAE": 0.442,
+      "n": 254880
+     },
+     "de6a12h": {
+      "RMSE": 2.324,
+      "MAE": 1.21,
+      "n": 254880
+     }
+    },
+    "mecanistico": {
+     "total": {
+      "RMSE": 1.89,
+      "MAE": 1.101,
+      "n": 509760
+     },
+     "ate6h": {
+      "RMSE": 0.98,
+      "MAE": 0.623,
+      "n": 254880
+     },
+     "de6a12h": {
+      "RMSE": 2.487,
+      "MAE": 1.58,
+      "n": 254880
+     }
+    }
+   },
+   "Tw": {
+    "gemeo": {
+     "RMSE": 0.62,
+     "MAE": 0.482,
+     "n": 509760
+    },
+    "mecanistico": {
+     "RMSE": 0.784,
+     "MAE": 0.558,
+     "n": 509760
+    }
+   },
+   "peso7d": {
+    "hibrido": {
+     "RMSE": 10.83,
+     "MAE": 7.79,
+     "n": 237
+    },
+    "mecanistico": {
+     "RMSE": 8.757,
+     "MAE": 6.3,
+     "n": 237
+    },
+    "erroRelHib": 1.97,
+    "erroRelMec": 1.57
+   },
+   "peso28d": {
+    "hibrido": {
+     "RMSE": 15.239,
+     "MAE": 11.831,
+     "n": 201
+    },
+    "mecanistico": {
+     "RMSE": 11.112,
+     "MAE": 9.149,
+     "n": 201
+    },
+    "erroRelHib": 2.89,
+    "erroRelMec": 2.27
+   },
+   "biomassa7d": {
+    "hibrido": {
+     "RMSE": 43.32,
+     "MAE": 31.161,
+     "n": 237
+    },
+    "mecanistico": {
+     "RMSE": 35.027,
+     "MAE": 25.201,
+     "n": 237
+    }
+   },
+   "biomassa28d": {
+    "hibrido": {
+     "RMSE": 60.956,
+     "MAE": 47.323,
+     "n": 201
+    },
+    "mecanistico": {
+     "RMSE": 44.449,
+     "MAE": 36.596,
+     "n": 201
+    }
+   },
+   "alfaMedio": 0.944
+  },
+  "1.08": {
+   "OD": {
+    "hibrido": {
+     "total": {
+      "RMSE": 1.777,
+      "MAE": 0.836,
+      "n": 480528
+     },
+     "ate6h": {
+      "RMSE": 0.904,
+      "MAE": 0.449,
+      "n": 240264
+     },
+     "de6a12h": {
+      "RMSE": 2.345,
+      "MAE": 1.223,
+      "n": 240264
+     }
+    },
+    "mecanistico": {
+     "total": {
+      "RMSE": 1.926,
+      "MAE": 1.141,
+      "n": 480528
+     },
+     "ate6h": {
+      "RMSE": 1.007,
+      "MAE": 0.651,
+      "n": 240264
+     },
+     "de6a12h": {
+      "RMSE": 2.53,
+      "MAE": 1.63,
+      "n": 240264
+     }
+    }
+   },
+   "Tw": {
+    "gemeo": {
+     "RMSE": 0.615,
+     "MAE": 0.48,
+     "n": 480528
+    },
+    "mecanistico": {
+     "RMSE": 0.793,
+     "MAE": 0.565,
+     "n": 480528
+    }
+   },
+   "peso7d": {
+    "hibrido": {
+     "RMSE": 11.427,
+     "MAE": 8.435,
+     "n": 222
+    },
+    "mecanistico": {
+     "RMSE": 10.536,
+     "MAE": 7.945,
+     "n": 222
+    },
+    "erroRelHib": 1.95,
+    "erroRelMec": 1.88
+   },
+   "peso28d": {
+    "hibrido": {
+     "RMSE": 18.135,
+     "MAE": 13.918,
+     "n": 186
+    },
+    "mecanistico": {
+     "RMSE": 18.011,
+     "MAE": 15.945,
+     "n": 186
+    },
+    "erroRelHib": 2.91,
+    "erroRelMec": 3.67
+   },
+   "biomassa7d": {
+    "hibrido": {
+     "RMSE": 45.706,
+     "MAE": 33.741,
+     "n": 222
+    },
+    "mecanistico": {
+     "RMSE": 42.143,
+     "MAE": 31.779,
+     "n": 222
+    }
+   },
+   "biomassa28d": {
+    "hibrido": {
+     "RMSE": 72.539,
+     "MAE": 55.671,
+     "n": 186
+    },
+    "mecanistico": {
+     "RMSE": 72.044,
+     "MAE": 63.782,
+     "n": 186
+    }
+   },
+   "alfaMedio": 1.095
+  },
+  "1.2": {
+   "OD": {
+    "hibrido": {
+     "total": {
+      "RMSE": 1.793,
+      "MAE": 0.847,
+      "n": 436104
+     },
+     "ate6h": {
+      "RMSE": 0.912,
+      "MAE": 0.454,
+      "n": 218052
+     },
+     "de6a12h": {
+      "RMSE": 2.367,
+      "MAE": 1.239,
+      "n": 218052
+     }
+    },
+    "mecanistico": {
+     "total": {
+      "RMSE": 1.946,
+      "MAE": 1.156,
+      "n": 436104
+     },
+     "ate6h": {
+      "RMSE": 1.02,
+      "MAE": 0.662,
+      "n": 218052
+     },
+     "de6a12h": {
+      "RMSE": 2.556,
+      "MAE": 1.651,
+      "n": 218052
+     }
+    }
+   },
+   "Tw": {
+    "gemeo": {
+     "RMSE": 0.612,
+     "MAE": 0.477,
+     "n": 436104
+    },
+    "mecanistico": {
+     "RMSE": 0.797,
+     "MAE": 0.565,
+     "n": 436104
+    }
+   },
+   "peso7d": {
+    "hibrido": {
+     "RMSE": 12.393,
+     "MAE": 9.165,
+     "n": 200
+    },
+    "mecanistico": {
+     "RMSE": 13.79,
+     "MAE": 10.908,
+     "n": 200
+    },
+    "erroRelHib": 2.03,
+    "erroRelMec": 2.72
+   },
+   "peso28d": {
+    "hibrido": {
+     "RMSE": 16.12,
+     "MAE": 12.759,
+     "n": 164
+    },
+    "mecanistico": {
+     "RMSE": 33.324,
+     "MAE": 32.224,
+     "n": 164
+    },
+    "erroRelHib": 2.7,
+    "erroRelMec": 7.19
+   },
+   "biomassa7d": {
+    "hibrido": {
+     "RMSE": 49.572,
+     "MAE": 36.66,
+     "n": 200
+    },
+    "mecanistico": {
+     "RMSE": 55.158,
+     "MAE": 43.634,
+     "n": 200
+    }
+   },
+   "biomassa28d": {
+    "hibrido": {
+     "RMSE": 64.481,
+     "MAE": 51.035,
+     "n": 164
+    },
+    "mecanistico": {
+     "RMSE": 133.297,
+     "MAE": 128.894,
+     "n": 164
+    }
+   },
+   "alfaMedio": 1.205
+  }
+ },
+ "DATAS": [
+  "2027-03-01",
+  "2027-06-01",
+  "2027-09-01",
+  "2027-12-01"
+ ],
+ "SEEDS": [
+  7,
+  11,
+  23
+ ],
+ "ALFAS": [
+  0.92,
+  1.08,
+  1.2
+ ]
+}
